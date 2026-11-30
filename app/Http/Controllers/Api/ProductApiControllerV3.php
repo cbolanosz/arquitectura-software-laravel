@@ -6,7 +6,6 @@ use App\Http\Controllers\Controller;
 use App\Http\Resources\ProductCollection; 
 use App\Models\Product; 
 use Illuminate\Http\JsonResponse; 
-use App\Http\Controllers\Requests\StoreProductApiRequest
 
 class ProductApiControllerV3 extends Controller 
 { 
